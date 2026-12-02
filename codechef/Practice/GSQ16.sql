@@ -3,6 +3,6 @@
 // Language: SQL​
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ16
-// Solved on: 2026-12-01T16:53:15.828Z
+// Solved on: 2026-12-02T16:12:17.704Z
 
 select * from Flights
