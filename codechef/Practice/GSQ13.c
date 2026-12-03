@@ -6,7 +6,7 @@
      department TEXT NOT NULL CHECK (department IN ('CSE', 'ECE', 'EEE')));
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ13
-// Solved on: 2026-12-02T16:08:57.821Z
+// Solved on: 2026-12-03T17:03:27.833Z
 
 /* Write a query to create a table employee with the mentioned constraints on the columns : 
 employee_id - PRIMARY KEY, 
