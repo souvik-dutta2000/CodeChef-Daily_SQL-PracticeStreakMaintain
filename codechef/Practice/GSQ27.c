@@ -8,7 +8,7 @@
 └──────────────┴────────────────┴────────┴────────┴─────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ27
-// Solved on: 2026-12-02T16:14:15.054Z
+// Solved on: 2026-12-03T17:07:05.155Z
 
 /* Debug this query to meet the following conditons
 - Passenger gender - Female AND
