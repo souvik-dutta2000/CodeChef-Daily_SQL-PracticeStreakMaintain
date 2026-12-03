@@ -4,7 +4,7 @@
 VALUES (34, 'Abel George', 910023432);
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS01/problems/GSQ05
-// Solved on: 2026-12-02T16:06:56.483Z
+// Solved on: 2026-12-03T17:01:43.746Z
 
 /* Solution as follows*/
 
