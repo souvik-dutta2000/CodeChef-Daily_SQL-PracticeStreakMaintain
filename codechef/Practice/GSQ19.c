@@ -5,7 +5,7 @@
     WHERE Origin = 'Mumbai';
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ19
-// Solved on: 2026-12-02T16:12:50.043Z
+// Solved on: 2026-12-03T17:05:27.441Z
 
 /* Write a query to identify flights that originate out of Mumbai */
 Select *
