@@ -5,7 +5,7 @@
 └────┴───────────────┴─────┴──────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS03/problems/GSQ54
-// Solved on: 2026-12-02T16:09:35.952Z
+// Solved on: 2026-12-03T17:04:07.336Z
 
 /* Write a query to add an additional column 'email' to the table 'customer'.
 Consider the table 'customer' to have Id, Name, Age, Address as existing columns*/
