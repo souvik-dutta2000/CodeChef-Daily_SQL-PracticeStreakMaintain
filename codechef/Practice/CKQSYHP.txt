@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/skill-test/CKQSYHP
-// Solved on: 2026-12-03T16:59:29.212Z
+// Solved on: 2026-12-04T17:59:36.654Z
 
-// source not captured automatically - copy it from the editor and use Manual Push
+// source not captured automatically - open the solution page and copy it manually
