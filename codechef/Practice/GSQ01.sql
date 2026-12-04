@@ -3,7 +3,7 @@
 // Language: SQL​
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS01/problems/GSQ01
-// Solved on: 2026-12-03T17:00:42.527Z
+// Solved on: 2026-12-04T18:00:11.093Z
 
 /*Click on Submit to check the output.
 Click on Next to proceed */
