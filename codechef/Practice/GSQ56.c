@@ -10,7 +10,7 @@
 └────┴───────────────┴─────┴──────────────┴───────────────────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS03/problems/GSQ56
-// Solved on: 2026-12-04T18:05:34.462Z
+// Solved on: 2026-12-05T17:50:19.057Z
 
 /*Write a query which does the following
 - Delete the entire row of the customer with customer id 1.
