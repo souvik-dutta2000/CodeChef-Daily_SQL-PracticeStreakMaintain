@@ -10,7 +10,7 @@
 └─────────────┴────────────────┴────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ14
-// Solved on: 2026-12-05T17:48:58.180Z
+// Solved on: 2026-12-06T18:21:09.463Z
 
 /* Write a query which does the following
 - Delete the row where the department is Client.
