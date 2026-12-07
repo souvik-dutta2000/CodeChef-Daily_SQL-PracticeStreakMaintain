@@ -5,7 +5,7 @@ where origin = 'Mumbai'
 or origin = 'New York';
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ24
-// Solved on: 2026-12-06T18:23:38.810Z
+// Solved on: 2026-12-07T18:16:28.284Z
 
 /*write a query that returns the rows which meet the following conditions
 - Either Origin is Mumbai or the Destination is Mumbai */
