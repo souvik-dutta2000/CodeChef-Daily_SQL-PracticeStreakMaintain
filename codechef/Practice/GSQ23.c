@@ -5,7 +5,7 @@ where origin = 'Mumbai'
 and passenger_id BETWEEN 10001 AND 10007;
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ23
-// Solved on: 2026-12-14T18:19:22.688Z
+// Solved on: 2026-12-14T18:55:25.493Z
 
 /* write a query below that returns the rows which meet the following conditions
 - Gender - Female
