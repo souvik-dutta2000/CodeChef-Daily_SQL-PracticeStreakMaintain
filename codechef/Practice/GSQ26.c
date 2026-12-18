@@ -9,7 +9,7 @@ Flights
 └──────────────┴────────────────┴────────┴────────┴─────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ26
-// Solved on: 2026-12-17T16:34:28.754Z
+// Solved on: 2026-12-18T17:38:18.948Z
 
 /* write a query with the following conditions
 - Destination city end in 'o' AND
