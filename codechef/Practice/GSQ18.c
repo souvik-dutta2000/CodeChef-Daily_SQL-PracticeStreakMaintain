@@ -4,7 +4,7 @@
      from Flights;
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ18
-// Solved on: 2026-12-17T16:32:32.358Z
+// Solved on: 2026-12-18T17:30:51.575Z
 
 /* Write a query to find the unique origin locations */
 select DISTINCT Origin 
