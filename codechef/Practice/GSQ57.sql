@@ -3,7 +3,7 @@
 // Language: SQL​
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS03/problems/GSQ57
-// Solved on: 2026-12-17T16:31:42.231Z
+// Solved on: 2026-12-18T17:29:30.360Z
 
 CREATE TABLE customer
 (
