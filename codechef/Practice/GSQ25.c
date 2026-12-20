@@ -11,7 +11,7 @@ where origin like '%York%';
 └──────────────┴────────────────┴────────┴──────────┴─────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ25
-// Solved on: 2026-12-18T17:38:05.742Z
+// Solved on: 2026-12-20T17:31:05.872Z
 
 /* Write a query that returns the rows which meet the following conditions
 - Passenger names that end with 'a' */
