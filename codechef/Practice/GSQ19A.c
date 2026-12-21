@@ -4,7 +4,7 @@
 where passenger_name BETWEEN 'A' AND 'D';
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ19A
-// Solved on: 2026-12-20T17:29:31.564Z
+// Solved on: 2026-12-21T12:42:11.083Z
 
 /* Write a query to do the following
 - Output all entries from the table
