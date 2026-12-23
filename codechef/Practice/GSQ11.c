@@ -10,7 +10,7 @@
 └─────────────┴────────────────┴────────────┴────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ11
-// Solved on: 2026-12-22T17:34:31.152Z
+// Solved on: 2026-12-23T18:21:56.817Z
 
 /* Write a query to do the following
 - Set hourly_pay to 150 for HR employees
