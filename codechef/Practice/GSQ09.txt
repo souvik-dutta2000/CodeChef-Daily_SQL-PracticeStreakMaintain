@@ -5,7 +5,7 @@ SET Age = 6
 WHERE student_id = 23;
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ09
-// Solved on: 2026-12-26T18:05:35.628Z
+// Solved on: 2026-12-27T18:09:35.075Z
 
 /*Write a query to set the Department as 'HR', for the employee with employee_id 2 to the existing table employee. */
 update employee set Department ='HR'
