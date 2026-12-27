@@ -3,6 +3,6 @@
 // Language: title VARCHAR(255) UNIQUE
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS01/problems/GSQ03E
-// Solved on: 2026-12-26T18:04:54.508Z
+// Solved on: 2026-12-27T18:08:16.688Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
