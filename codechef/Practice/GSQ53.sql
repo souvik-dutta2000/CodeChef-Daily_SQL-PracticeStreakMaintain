@@ -3,7 +3,7 @@
 // Language: SQL​
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS03/problems/GSQ53
-// Solved on: 2026-12-26T18:06:40.472Z
+// Solved on: 2026-12-27T18:11:14.047Z
 
 /* Write a query which does the following */
 
