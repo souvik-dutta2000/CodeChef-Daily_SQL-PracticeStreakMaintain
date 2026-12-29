@@ -4,7 +4,7 @@
     from Flights;
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ17
-// Solved on: 2026-12-29T18:03:18.551Z
+// Solved on: 2026-12-29T20:41:59.977Z
 
 /* Write a query which does the following
 - Fetch the entry specifically from 2 columns - 'Passenger_name' and 'Gender' */
