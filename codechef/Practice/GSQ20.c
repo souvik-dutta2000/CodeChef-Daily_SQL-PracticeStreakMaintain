@@ -9,7 +9,7 @@
 └────────────────┴────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ20
-// Solved on: 2026-12-28T16:56:26.931Z
+// Solved on: 2026-12-29T18:07:46.277Z
 
 /* Write a query that does the following
 - Where the origin of the flight is 'New York'
