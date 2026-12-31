@@ -1,29 +1,21 @@
 // Problem: GSQ15
 // Platform: codechef
-// Language: /* Solution as follows */
-
-INSERT INTO employee (Id,Name,Age,Address)
-
-/* Code had the following 2 errors
-- Column 1 was the primary key - hence it must be unique
-- Column 4 has constraints of 'unique' varchar - hence no entries can be duplicate*/
-VALUES  (1, 'John Smith', 25,  '123 Main St'),
-        (2, 'Sarah Johnson', 30,'456 Broadway'),
-        (3, 'Michael Brown', 45,  '123 BroadwaySt'),
-        (4, 'Jessica Davis', 28,  '321 Elm St');
+// Language: ┌─────────────┬────────────────┬────────────┐
+│ Employee_id │ Employee_Name  │ Department │
+├─────────────┼────────────────┼────────────┤
+│ 1           │ Kayla Thompson │ Sales      │
+│ 2           │ Ethan Chen     │ Operations │
+│ 3           │ Julia Lee      │ Client     │
+│ 4           │ Marcus Garcia  │ Product    │
+└─────────────┴────────────────┴────────────┘
 // Verdict: Accepted
-// URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ15?tab=solution
-// Solved on: 2026-10-14T18:13:47.866Z
+// URL: https://www.codechef.com/learn/course/sql/SQ00LS02/problems/GSQ15
+// Solved on: 2026-12-31T14:37:53.918Z
 
-/* Debug this query to run the problem successfully. 
-- Don’t worry about the actual values as long as you get the query to run. */
-
-INSERT INTO employee (Id,Name,Age,Address)
-
-/* Code had the following 2 errors
-- Column 1 was the primary key - hence it must be unique
-- Column 4 has constraints of 'unique' varchar - hence no entries can be duplicate*/
-VALUES  (1, 'John Smith', 25,  '123 Main St'),
-        (2, 'Sarah Johnson', 30,'456 Broadway'),
-        (3, 'Michael Brown', 45,  '123 BroadwaySt'),
-        (4, 'Jessica Davis', 28,  '321 Elm St');
+/* Write a query which does the following
+- Delete the row where the department is Client.
+- Output the entire table.
+*/
+DELETE FROM employee
+WHERE Department ='Client';   
+select * from employee;
